@@ -33,3 +33,9 @@ The demo is deliberately minimal. The service I deliver adds:
 retry with backoff, proxy rotation, auth, HTML/PDF/JSON targets,
 thresholds (ignore layout noise), delivery to Slack/Telegram/email,
 and a history log so you can see when a change happened, not just that it did.
+
+## Writing
+
+I built this as a public demo to show how the service works end to end.
+Write-up with the reasoning behind the "boring tech" choices:
+[dev.to — I Built a Page-Change Monitor in 120 Lines of Python](https://dev.to/nightvoyag/i-built-a-page-change-monitor-in-120-lines-of-python-no-dependencies-1pf0)
