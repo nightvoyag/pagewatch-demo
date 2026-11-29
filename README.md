@@ -34,6 +34,17 @@ retry with backoff, proxy rotation, auth, HTML/PDF/JSON targets,
 thresholds (ignore layout noise), delivery to Slack/Telegram/email,
 and a history log so you can see when a change happened, not just that it did.
 
+## Contact / Hire me
+
+Fixed-price build work — small web tools, change monitors, Python automations:
+
+- **Watch-and-tell setup** (your URLs, your digest, a month running): $150–300
+- **One-job tool** (a small script or web tool, one workflow): $500–1,000, one week
+- **MVP** (2–3 features, auth, deployed): $2,500–5,000, 3–4 weeks
+
+Email: **nightvoyager56@outlook.com** — reply time: next business day.
+
+
 ## Writing
 
 I built this as a public demo to show how the service works end to end.
